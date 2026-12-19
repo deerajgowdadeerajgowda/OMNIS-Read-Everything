@@ -1,0 +1,23 @@
+.env
+.venv/
+__pycache__/
+.adk/
+
+# Secrets
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local databases and sessions
+*.db
+*.sqlite
+*.sqlite3
+.adk/
+
+# Local uploads
+agents/read_everything/uploads/*
+!agents/read_everything/uploads/.gitkeep
